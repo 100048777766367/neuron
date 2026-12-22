@@ -1,7 +1,7 @@
 {
     "contract": "bodhi.contract.v1",
     "identity": "100048777766367/neuron",
-    "epoch": 160,
-    "cid": "60f7c81ae427169a9ba825a906742091fdac429625b1542c708207f0a0d24eccc269ae666559365110a6131b5baff094abd6fe8f27142e526697749abc6438e5",
+    "epoch": 161,
+    "cid": "2b7441ed492c51069e45de1b750cfd19f0b145befd607de38bf873f9292004904c1270ecb52bd011e1692bfdea3942f65299bcfe2ad97b4e01ef9bb0acd0ff20",
     "proof": "XOR_INVARIANT_VALID"
 }
